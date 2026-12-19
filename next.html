@@ -1,0 +1,156 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What&amp;rsquo;s next</title><style>
+:root{--rust:#A34827;--lbl:#A33C18;--ttl:#342820;--ink:#3A2E25;--mute:#7B6E63;
+--sage:#8A9A78;--green:#426A3C;--done:#3F7A4A;--fail:#9E3B23;--gold:#C9A227;
+--panel:#F6F0E4;--tan:#F2E5D2;--line:#E6DAC6;--bg:#FDFAF3;--card:#FFFCF6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+a{color:var(--rust)}
+.bar{background:var(--rust);color:#fff;padding:0 16px;position:sticky;top:0;z-index:30;
+display:flex;align-items:center;gap:18px;min-height:46px;flex-wrap:wrap}
+.brandline{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+nav{margin-left:auto;display:flex;gap:16px}
+nav a{color:rgba(255,255,255,.84);text-decoration:none;font-size:11.5px;letter-spacing:.09em;
+text-transform:uppercase;font-weight:700;padding:14px 0 12px;border-bottom:2px solid transparent}
+nav a.on,nav a:hover{color:#fff;border-bottom-color:#fff}
+.hero{position:relative;background:#F7EFE2;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img.bg{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;
+object-position:center 62%}
+.mark{position:absolute;left:5%;top:17%;width:min(31%,330px)}
+.mark img{display:block;width:100%}
+.herocap{position:absolute;left:5.5%;top:54%;max-width:33%}
+.herocap .k{font-size:clamp(8.5px,.92vw,11px);letter-spacing:.18em;text-transform:uppercase;
+color:var(--rust);font-weight:700}
+.herocap .v{font-size:clamp(11px,1.35vw,17px);color:#5A4636;margin-top:5px;line-height:1.4}
+@media(max-width:700px){.hero img.bg{height:168px;object-fit:cover;object-position:72% 58%}
+.mark{width:172px;left:14px;top:50%;transform:translateY(-50%)}.herocap{display:none}}
+.wrap{padding:0 16px 70px}
+@media(min-width:960px){.wrap{max-width:1150px;margin:0 auto}}
+.intro{padding:20px 0 2px;max-width:640px}
+.intro h2{margin:0;font-size:19px;color:var(--ttl)}
+.intro p{margin:7px 0 0;font-size:14px;color:var(--mute)}
+.filters{display:flex;gap:7px;flex-wrap:wrap;padding:16px 0 6px;position:sticky;top:46px;
+background:linear-gradient(var(--bg) 78%,rgba(253,250,243,0));z-index:12;padding-bottom:14px}
+.f{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:6px 14px;
+font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--mute);
+cursor:pointer;font-family:inherit}
+.f.on{background:var(--rust);border-color:var(--rust);color:#fff}
+.pc{border:1px solid var(--line);border-radius:10px;margin:14px 0;background:var(--card);
+overflow:hidden;scroll-margin-top:100px}
+.eyebrow{font-size:9.6px;letter-spacing:.13em;text-transform:uppercase;color:var(--rust);
+font-weight:700;padding:14px 16px 0}
+.ph{padding:0 16px 13px}
+h3.pt{margin:3px 0 0;font-size:21px;color:var(--ttl);font-weight:700;letter-spacing:-.01em}
+h3.pt .n{color:var(--lbl);font-variant-numeric:tabular-nums}
+.status{font-size:9.6px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin-top:6px}
+.GREEN{color:var(--green)}.DONE{color:var(--done)}.NEW{color:var(--rust)}.FAIL{color:var(--fail)}
+.lede{font-size:13.6px;margin:8px 0 0;line-height:1.52}
+.shots{display:flex;gap:11px;flex-wrap:wrap;padding:0 16px 5px}
+.shot{flex:1 1 235px;max-width:345px}
+.shot .lab{font-size:9.4px;letter-spacing:.1em;text-transform:uppercase;color:var(--rust);
+font-weight:700;background:var(--panel);padding:7px 9px;border-radius:7px 7px 0 0}
+.shot img{display:block;width:100%;background:var(--panel);border-radius:0 0 7px 7px}
+.shot .cap{font-size:11px;color:var(--mute);line-height:1.45;padding:5px 2px 0}
+.sec{font-size:9.6px;letter-spacing:.13em;text-transform:uppercase;color:var(--rust);
+font-weight:700;margin:14px 16px 0;padding-bottom:5px;border-bottom:1px solid var(--line)}
+.rows{padding:0 16px}
+.row{padding:11px 0;border-bottom:1px solid #F4EDE1}
+.row:last-child{border-bottom:0}
+.rl{font-size:9.6px;letter-spacing:.08em;text-transform:uppercase;color:var(--lbl);font-weight:700}
+.rg{font-weight:700;font-size:13.6px;margin-top:2px}
+.badge{display:inline-block;font-size:8.6px;letter-spacing:.07em;font-weight:700;padding:2px 6px;
+border-radius:3px;margin-left:7px;vertical-align:1px;background:#EEE6D8;color:var(--mute)}
+.rt{font-size:13.6px;margin-top:4px}
+.note{background:var(--tan);margin:13px 16px 15px;padding:12px 14px;border-radius:8px}
+.note .nh{font-size:9.6px;letter-spacing:.09em;text-transform:uppercase;color:var(--lbl);
+font-weight:700;margin-bottom:5px}
+.note .nt{font-size:12.6px;line-height:1.5}
+.srcs{display:flex;flex-wrap:wrap;gap:11px;padding:3px 16px 17px}
+.src{display:flex;gap:9px;align-items:center;flex:1 1 210px;min-width:0}
+.src img{width:36px;height:36px;border-radius:6px;object-fit:cover;flex:0 0 36px;
+border:1px solid var(--line)}
+.src .sw{width:36px;height:36px;border-radius:6px;flex:0 0 36px;background:var(--panel);
+border:1px solid var(--line)}
+.src .sn{font-weight:700;font-size:11.9px;line-height:1.3}
+.src .sc{font-size:10.2px;color:var(--mute)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:18px 16px 46px;font-size:11.6px;
+color:var(--mute);text-align:center}
+footer img{width:92px;opacity:.62;display:block;margin:0 auto 10px}
+.hide{display:none}
+.gz{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:12px 0;
+display:flex;gap:13px;padding:13px;align-items:flex-start}
+.gz img{width:62px;height:62px;border-radius:7px;object-fit:cover;flex:0 0 62px;
+border:1px solid var(--line)}
+.gz .gsw{width:62px;height:62px;border-radius:7px;flex:0 0 62px;background:var(--panel);
+border:1px dashed var(--line)}
+.gz .gn{font-weight:700;font-size:14.5px}
+.gz .gm{font-size:10.6px;color:var(--mute);margin-top:3px}
+.gz .gu{font-size:12px;margin-top:6px}
+.gz .gu a{text-decoration:none;display:inline-block;background:var(--panel);border-radius:4px;
+padding:2px 7px;margin:2px 4px 0 0;font-size:11px;font-weight:700}
+.stage{margin:26px 0 0}
+.sh{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--rust);font-weight:700}
+.st{font-size:17px;color:var(--ttl);font-weight:700;margin:3px 0 2px}
+.sd{font-size:13px;color:var(--mute);max-width:660px}
+.stage.hold .sh{color:var(--fail)}
+.task{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:11px 0;
+overflow:hidden}
+.tk{display:flex;align-items:baseline;gap:9px;padding:12px 14px 2px}
+.tk .tn{font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--lbl);
+font-weight:700}
+.tk .tt{font-size:15.5px;font-weight:700;color:var(--ttl)}
+.tk .tc{margin-left:auto;font-size:10.6px;color:var(--mute);font-variant-numeric:tabular-nums}
+.twhy{font-size:12.5px;color:var(--mute);padding:3px 14px 9px}
+ol.steps{list-style:none;margin:0;padding:0 14px 12px}
+ol.steps li{display:flex;gap:11px;padding:8px 0;border-top:1px solid #F4EDE1;align-items:flex-start}
+ol.steps li label{display:flex;gap:11px;cursor:pointer;width:100%;align-items:flex-start}
+ol.steps input{margin:2px 0 0;width:18px;height:18px;flex:0 0 18px;accent-color:var(--rust)}
+ol.steps .sx{font-size:13.6px}
+ol.steps input:checked+.sx{color:var(--mute);text-decoration:line-through;
+text-decoration-color:rgba(123,110,99,.45)}
+.prog{position:sticky;top:46px;background:var(--bg);padding:14px 0 10px;z-index:12}
+.pb{height:7px;background:var(--panel);border-radius:5px;overflow:hidden}
+.pb i{display:block;height:100%;background:var(--rust);width:0;transition:width .22s}
+.pn{font-size:11.4px;color:var(--mute);margin-top:6px;letter-spacing:.03em}
+.reset{text-align:center;padding:22px 0 0}
+.reset button{background:none;border:1px solid var(--line);border-radius:18px;color:var(--mute);
+font:inherit;font-size:11.5px;padding:6px 15px;cursor:pointer}
+
+.fire{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--rust);font-weight:700;
+padding:9px 0 6px;margin:2px 0 0;border-top:1px dashed var(--line);text-align:center}
+</style></head><body>
+<div class="bar"><span class="brandline">Handmade by Lilian</span><nav><a href="index.html">Pieces</a><a href="next.html" class="on">What&rsquo;s next</a><a href="glazes.html">Glazes</a></nav></div>
+<div class="wrap">
+<div class="intro"><h2>What&rsquo;s next</h2><p>Your last order arrived, so nothing is waiting on glaze any more. What orders this list now is the clock on the greenware and the one glaze you have never fired.</p></div>
+<div class="prog"><div class="pb"><i></i></div><div class="pn"></div></div>
+<div class="stage"><div class="sh">Stage one</div><div class="st">Before the next bisque</div><div class="sd">These three have unfired clay or raw engobe on them. They set the date of the next bisque load, so everything else waits on nothing but them.</div></div><div class="task"><div class="tk"><span class="tn">Piece 10</span><span class="tt">Inverted cone bowl</span><span class="tc" data-count>0 / 12</span></div><div class="twhy">The dashes have to line up with lines that don&rsquo;t exist yet &mdash; so the divisions get marked before the trailing, not after.</div><ol class="steps"><li><label><input type="checkbox" id="b1"><span class="sx">Smooth the rim nicks with a <b>barely damp sponge</b> &mdash; don't sand dry</span></label></li><li><label><input type="checkbox" id="b2"><span class="sx"><b>Speckled Buff EG-002</b> over the whole pot, inside and out, thin coats</span></label></li><li><label><input type="checkbox" id="b3"><span class="sx">Let it go <b>touch-dry</b> before trailing &mdash; onto a damp coat the dots sink and spread</span></label></li><li><label><input type="checkbox" id="b4"><span class="sx">Reduce engobe in a shallow dish to <b>soft toothpaste</b> (hours to overnight, stir so it doesn't skin)</span></label></li><li><label><input type="checkbox" id="b5"><span class="sx">Trail short raised dashes, <b>lower third outside only</b>, aligned with where the 8 lines will stop. Prop the pot so you're working horizontal, or dots become commas. ~1&nbsp;mm proud</span></label></li></ol><div class="fire">&rarr; into the bisque load</div><ol class="steps"><li><label><input type="checkbox" id="b6"><span class="sx">Mark <b>8 equal divisions</b> &mdash; wrap a paper strip, mark the overlap, take it off and <b>fold it in half three times</b>. Those creases are your eight</span></label></li><li><label><input type="checkbox" id="b7"><span class="sx">Tape the <b>8 vertical lines, 5&nbsp;mm pinstripe</b>. Each starts outside, <b>crosses the lip and continues inside</b>, aligned. <b>Burnish every edge hard</b></span></label></li><li><label><input type="checkbox" id="b8"><span class="sx">Horizontal lines in <b>wax resist on a banding wheel</b>, not tape &mdash; tape won't follow a circle on a cone. One inside framing a <b>2&Prime; centre disc</b>, one outside <b>two-thirds down</b></span></label></li><li><label><input type="checkbox" id="b9"><span class="sx">Brush the wedges &mdash; <b>never pour</b>, it floods the tape. 2&ndash;3 coats, alternating <b>Cedar Shino</b> and <b>Goldenrod Shino</b>, inside and out. Stroke <b>parallel</b> to the lines, never across them</span></label></li><li><label><input type="checkbox" id="b10"><span class="sx"><b>Cacao Gloss SH-31</b> in the base zones &mdash; the 2&Prime; centre disc and the lower third outside. A dark glaze breaks lighter over your trailed dashes</span></label></li><li><label><input type="checkbox" id="b11"><span class="sx">Pull the tape <b>once the glaze loses its sheen but before bone dry</b>. Sponge any beads off the wax lines</span></label></li><li><label><input type="checkbox" id="b12"><span class="sx">Wipe a measured bare band <b>&frac12;&ndash;&frac34;&Prime; up from the contact</b>. <b>Cookie</b></span></label></li></ol></div><div class="task"><div class="tk"><span class="tn">Piece 20</span><span class="tt">Carved leaf vase</span><span class="tc" data-count>0 / 6</span></div><div class="twhy">Carve while it still has moisture in it. Everything after this is on fired engobe, which you can scrub.</div><ol class="steps"><li><label><input type="checkbox" id="a1"><span class="sx">Carve leaves &amp; stems, V-tool, <b>2&nbsp;mm deep</b> &mdash; deeper than feels right, the engobe softens every line</span></label></li><li><label><input type="checkbox" id="a2"><span class="sx"><b>Speckled Buff EG-002</b>, thin coats, whole pot. Brush <b>across</b> the lines, never along. Don't flood the grooves</span></label></li></ol><div class="fire">&rarr; into the bisque load</div><ol class="steps"><li><label><input type="checkbox" id="a3"><span class="sx"><b>V-313 Red Brown thinned 4:1</b> &mdash; flood the carved area, let the wet sheen go, wipe back with a damp sponge, rinsing often. <b>You can scrub</b> &mdash; the engobe is fired and won't move</span></label></li><li><label><input type="checkbox" id="a4"><span class="sx"><b>Zinc-Free Clear SW-004</b>, 2 coats inside. Pour in, swirl, pour out. <b>Stop ~1&Prime; below the rim</b> so it doesn't collide with the rim dip</span></label></li><li><label><input type="checkbox" id="a5"><span class="sx"><b>Light Sepia PC-34</b> &mdash; dip upside down <b>~2&Prime; deep</b>. Thick at the lip, thinning down. One glaze, not three</span></label></li><li><label><input type="checkbox" id="a6"><span class="sx">Body stays <b>bare fired engobe, no clear</b>. Wax the foot and &frac14;&Prime; up the wall. <b>Cookie</b> &mdash; Light Sepia is HIGH flow</span></label></li></ol></div><div class="task"><div class="tk"><span class="tn">Piece 11</span><span class="tt">Large, mostly flat plate</span><span class="tc" data-count>0 / 7</span></div><div class="twhy">The engobe needs its own firing before you can paint on it &mdash; raw engobe lifts under a wet brush.</div><ol class="steps"><li><label><input type="checkbox" id="c1"><span class="sx"><b>Speckled Buff EG-002</b>, 2 coats, top and back. Plate is already bisque &mdash; this is the engobe layer</span></label></li><li><label><input type="checkbox" id="c2"><span class="sx">Send it for a <b>second bisque</b>. This is what lets you paint watercolour-style on it later</span></label></li></ol><div class="fire">&rarr; second bisque</div><ol class="steps"><li><label><input type="checkbox" id="c3"><span class="sx">Paint the botanicals: flowers <b>Melon-Choly SC-2</b>, leaves <b>It's Sage SC-79</b>, stems and fine detail <b>Brown Cow SC-41</b></span></label></li><li><label><input type="checkbox" id="c4"><span class="sx"><b>One thinned coat</b>, building a second only for depth. <b>Not three.</b> Thin on a tile or palette, <b>never in the jar</b>. Test the dilution on a scrap first</span></label></li><li><label><input type="checkbox" id="c5"><span class="sx"><b>Reserve your whites</b> &mdash; leave speckled ground unpainted for highlights. Work light to dark; wet-into-wet where you want bleed, let areas dry where you want an edge</span></label></li><li><label><input type="checkbox" id="c6"><span class="sx">Back, optional: sponge <b>Rawhide SC-46</b> lightly, then sparse <b>Brown Cow</b>. Leave plenty of cream showing. No botanicals outside</span></label></li><li><label><input type="checkbox" id="c7"><span class="sx"><b>Matte Clear SW-002</b>, two thin coats, both surfaces. Washes this thin don't self-gloss, so the clear is needed. Brush gently, one direction</span></label></li></ol></div>
+<div class="stage"><div class="sh">Stage two</div><div class="st">Glaze now &mdash; nothing is blocked</div><div class="sd">All four are bisque, all four have every glaze in hand. Worked easiest first, so you build a rhythm before the piece with five glazes on it.</div></div><div class="task"><div class="tk"><span class="tn">Piece 16</span><span class="tt">Wavy-rim bowl</span><span class="tc" data-count>0 / 5</span></div><div class="twhy">Engobe is already fired in, so this one starts at the rim band. Two glazes, no flow risk below the lip.</div><ol class="steps"><li><label><input type="checkbox" id="f1"><span class="sx"><b>V-313 Red Brown, thinned 4:1</b> &mdash; band along the lip on a banding wheel, wrapping <b>over the edge onto both faces</b>, then pulled about &frac12;&Prime; down and allowed to die out</span></label></li><li><label><input type="checkbox" id="f2"><span class="sx">Two light passes, strongest on the lip and the <b>wave crests</b> &mdash; those thin and go dark anyway. Feather the lower edge with a <b>barely damp brush</b>. If a section is too strong, wipe <b>along</b> the rim, never across it</span></label></li><li><label><input type="checkbox" id="f3"><span class="sx">Test the dilution with one stroke <b>on the underside first</b> &mdash; underglaze darkens a lot once glaze goes over. Weaker than feels right is correct. Soft round brush ~&frac12;&Prime;, <b>not a liner</b></span></label></li><li><label><input type="checkbox" id="f4"><span class="sx"><b>Melon-Choly SC-2, thinned to a wash</b> &mdash; soft organic areas inside and out, fading out <b>before the crests</b> so it doesn't bury the rust. Not opaque</span></label></li><li><label><input type="checkbox" id="f5"><span class="sx"><b>Honey Flux PC-17</b>, one coat, <b>5&nbsp;mm band at the lip, interior face only</b>. Lay it over the dried Red Brown gently &mdash; that underglaze is unfired and will drag if you scrub</span></label></li></ol></div><div class="task"><div class="tk"><span class="tn">Piece 12</span><span class="tt">Round bowl</span><span class="tc" data-count>0 / 5</span></div><div class="twhy">Three glazes, no overlaps to manage. The rings come from thickness, not from stacking.</div><ol class="steps"><li><label><input type="checkbox" id="d1"><span class="sx"><b>Landslide SW-188</b>, 2&ndash;3 coats, whole interior, <b>stopping &frac14;&Prime; below the lip</b>. Don't go thin &mdash; thickness makes the rings</span></label></li><li><label><input type="checkbox" id="d2"><span class="sx"><b>Goldenrod Shino 088</b>, 2 coats outside. Even and calm. Add nothing else out here</span></label></li><li><label><input type="checkbox" id="d3"><span class="sx"><b>Cedar Shino 087</b> rim band, ~&frac14;&Prime;, over the lip onto both faces, brushed last on a banding wheel</span></label></li><li><label><input type="checkbox" id="d4"><span class="sx">No foot &mdash; wipe a measured bare band <b>&frac12;&ndash;&frac34;&Prime; up from the contact</b> on a banding wheel</span></label></li><li><label><input type="checkbox" id="d5"><span class="sx"><b>Cookie</b> underneath</span></label></li></ol></div><div class="task"><div class="tk"><span class="tn">Piece 03</span><span class="tt">Deep round bowl</span><span class="tc" data-count>0 / 6</span></div><div class="twhy">The flux band is the whole piece. Keep it to one lip face and one coat.</div><ol class="steps"><li><label><input type="checkbox" id="e1"><span class="sx"><b>Cacao Gloss SH-31</b> &mdash; 2 coats where glazes stack, <b>3 coats on the lower exterior only</b></span></label></li><li><label><input type="checkbox" id="e2"><span class="sx"><b>Chai Gloss SH-11</b>, 2 coats, broad irregular areas, feathered ends. <b>Keep it out from under the exterior rim band</b></span></label></li><li><label><input type="checkbox" id="e3"><span class="sx"><b>Micro Champagne SW-215</b>, 1 light coat, <b>interior only</b>, avoiding the central pool</span></label></li><li><label><input type="checkbox" id="e4"><span class="sx"><b>Honey Flux PC-17</b> &mdash; one coat, <b>5&nbsp;mm band at the lip, exterior</b>. Not below it, not two coats</span></label></li><li><label><input type="checkbox" id="e5"><span class="sx">Interior Honey Flux starts <b>1&ndash;2&nbsp;cm below the rim</b>. Never flux both faces of the same lip</span></label></li><li><label><input type="checkbox" id="e6"><span class="sx">Measure foot clearance from the <b>bottom of the drip</b>, not the band. <b>Cookie</b></span></label></li></ol></div><div class="task"><div class="tk"><span class="tn">Piece 05</span><span class="tt">Small footed bowl</span><span class="tc" data-count>0 / 5</span></div><div class="twhy">The collage. Five glazes inside, one flux holding the joins &mdash; save it for a day you have time.</div><ol class="steps"><li><label><input type="checkbox" id="g1"><span class="sx"><b>Speckled Buff EG-002</b>, 2 coats, exterior, matte. <b>Nothing flowing outside.</b> This exterior is what makes the interior risk manageable &mdash; do not add to it</span></label></li><li><label><input type="checkbox" id="g2"><span class="sx"><b>Sea Salt SW-118</b>, 2 coats, whole interior. <b>Stir between coats</b> or the crystals settle in the jar. This gives cream and green at once, with no edges</span></label></li><li><label><input type="checkbox" id="g3"><span class="sx"><b>Melon-Choly SC-2</b> &mdash; thin, two or three irregular areas. <b>Feather the edges while wet</b></span></label></li><li><label><input type="checkbox" id="g4"><span class="sx"><b>Rawhide SC-46</b> overlapping the salmon edges and running out into open Sea Salt. Goes semi-transparent at cone 6, so across an edge it <b>veils rather than blocks</b></span></label></li><li><label><input type="checkbox" id="g5"><span class="sx"><b>Flux Blossom PCF-54</b> &mdash; light coat, <b>only across the boundaries</b>, not over whole areas. Its only job is to melt the joins. <b>Keep it short of the lip</b></span></label></li></ol></div>
+<div class="stage hold"><div class="sh">Stage three</div><div class="st">Test the Mystic Tide first</div><div class="sd"><b>You have never fired this glaze.</b> Both pieces below are built around it, and on #15 it runs down a smooth vertical wall. One tile in the next glaze firing answers it.</div></div><div class="task"><div class="tk"><span class="tn">Test tile</span><span class="tt">Mystic Tide vertical test tile</span><span class="tc" data-count>0 / 1</span></div><div class="twhy">One tile now costs you nothing. Finding out on #15 costs you the piece.</div><ol class="steps"><li><label><input type="checkbox" id="t1"><span class="sx"><b>Mystic Tide on a vertical bisque tile</b> &mdash; one coat on the top half, two on the bottom, so you see what thickness does. <b>Fire it upright on a cookie.</b> You have never fired this glaze, and both #15 and #02 are built around it</span></label></li></ol></div><div class="task"><div class="tk"><span class="tn">Piece 15</span><span class="tt">Round bowl</span><span class="tc" data-count>0 / 5</span></div><div class="twhy">Rawhide first, Mystic Tide over it &mdash; reversed, you get a hard line instead of a blend.</div><ol class="steps"><li><label><input type="checkbox" id="h1"><span class="sx"><b>Sandstone Shino MBG094</b> &mdash; one coat, a band about &frac34;&Prime; wide over the lip onto both faces, banding wheel. <b>Do this first</b> so everything else is laid up to it. The wall is smooth; a breaking glaze needs an edge, and the lip is the only one</span></label></li><li><label><input type="checkbox" id="h2"><span class="sx"><b>Rawhide SC-46</b>, 2 coats from just under the midpoint down to the wax line. Start it <b>while the rim band is still damp to the touch</b> so the two soften into each other instead of meeting at a seam</span></label></li><li><label><input type="checkbox" id="h3"><span class="sx"><b>Mystic Tide PCF-33, ONE coat only</b>, from just below the Sandstone band down over the top edge of the Rawhide, overlapping about an inch. <b>Order matters</b> &mdash; Rawhide first, Mystic Tide over it. Reverse it and you get a hard line</span></label></li><li><label><input type="checkbox" id="h4"><span class="sx"><b>Mystic Tide, 2&ndash;3 coats</b> over the full interior, up to the inside edge of the rim band. This is where it's allowed to be thick &mdash; a closed well contains flow</span></label></li><li><label><input type="checkbox" id="h5"><span class="sx"><b>River Birch PCF-74</b> &mdash; three or four irregular strokes from just under the rim, <b>different lengths, none reaching the centre</b>. Interior only, no River Birch outside</span></label></li></ol></div><div class="task"><div class="tk"><span class="tn">Piece 02</span><span class="tt">Tall straight cup</span><span class="tc" data-count>0 / 4</span></div><div class="twhy">Vinyl resist. Mystic Tide stays in the top inch and travels on its own.</div><ol class="steps"><li><label><input type="checkbox" id="i1"><span class="sx"><b>Speckled Buff EG-002</b>, 2 coats to bisque. Let it dry. <b>Test the removable vinyl's adhesion on a scrap</b>, then place the leaf silhouettes</span></label></li><li><label><input type="checkbox" id="i2"><span class="sx"><b>Coyote Shino MBG042</b>, 2 brush coats over the unmasked areas, <b>including the interior</b>. Dry between coats</span></label></li><li><label><input type="checkbox" id="i3"><span class="sx"><b>Mystic Tide PCF-33</b>, one coat, confined to the <b>top 1&Prime; of the exterior</b>. Expect it to travel further than you put it &mdash; it's the only mobile glaze on this piece</span></label></li><li><label><input type="checkbox" id="i4"><span class="sx">Vinyl off &rarr; <b>V-313 Red Brown</b> on a script liner: one stem down each leaf, three or four veins off it. Herron Clear inside the leaf shapes only is optional if you want them glossy &mdash; <b>veins first, clear over</b></span></label></li></ol></div>
+<div class="reset"><button id="rs">Clear every tick</button></div></div>
+
+<script>
+var K='pottery-next-v1';
+var st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+var boxes=[].slice.call(document.querySelectorAll('ol.steps input'));
+boxes.forEach(function(b){if(st[b.id])b.checked=true;b.addEventListener('change',sync)});
+function sync(){
+ boxes.forEach(function(b){st[b.id]=b.checked});
+ try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}
+ var d=0;boxes.forEach(function(b){if(b.checked)d++});
+ document.querySelector('.pb i').style.width=(d/boxes.length*100)+'%';
+ document.querySelector('.pn').textContent=d+' of '+boxes.length+' done';
+ [].forEach.call(document.querySelectorAll('.task'),function(t){
+  var bs=t.querySelectorAll('ol.steps input'),c=0;
+  [].forEach.call(bs,function(b){if(b.checked)c++});
+  t.querySelector('[data-count]').textContent=c+' / '+bs.length;});
+}
+document.getElementById('rs').onclick=function(){
+ if(!confirm('Clear every tick?'))return;
+ boxes.forEach(function(b){b.checked=false});sync();};
+sync();
+</script><footer><img src="i/logo.png" alt="Handmade by Lilian">
+Cone 6 oxidation &middot; decorative ware except where noted.<br>
+<a href="Glazing-Plan.pdf">Download the full plan as a PDF</a></footer></body></html>
