@@ -10,24 +10,27 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);
 font:15px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
 a{color:var(--rust)}
-.bar{background:var(--rust);color:#fff;padding:11px 16px 13px;position:sticky;top:0;z-index:30;
-display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
-.brandblock{display:flex;flex-direction:column;line-height:1.08}
-.brandblock .k{font-size:10px;letter-spacing:.19em;text-transform:uppercase;
-color:rgba(255,255,255,.7);font-weight:700}
-.brandblock .t{font-size:23px;font-weight:700;letter-spacing:-.018em;color:#fff;margin-top:5px}
-@media(max-width:700px){.brandblock .t{font-size:19px}.bar{padding:9px 14px 11px}}
+.bar{background:var(--rust);color:#fff;padding:0 16px;position:sticky;top:0;z-index:30;
+display:flex;align-items:center;gap:18px;min-height:48px;flex-wrap:wrap}
+.brandline{font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;
+color:rgba(255,255,255,.95)}
 .bar::after{content:'';position:absolute;left:0;right:0;top:100%;height:30px;pointer-events:none;
 background:linear-gradient(rgba(163,72,39,.42),rgba(163,72,39,.16) 45%,rgba(163,72,39,0))}
 
 nav{margin-left:auto;display:flex;gap:16px}
 nav a{color:rgba(255,255,255,.84);text-decoration:none;font-size:11.5px;letter-spacing:.09em;
-text-transform:uppercase;font-weight:700;padding:0 0 4px;border-bottom:2px solid transparent}
+text-transform:uppercase;font-weight:700;padding:15px 0 13px;border-bottom:2px solid transparent}
 nav a.on,nav a:hover{color:#fff;border-bottom-color:#fff}
 .hero{position:relative;background:#F7EFE2;overflow:hidden}
 .hero img.bg{display:block;width:100%;height:auto;max-height:420px;object-fit:cover;
 object-position:center 62%}
-.mark{position:absolute;left:2.2%;top:5%;width:min(26%,290px)}
+.mark{position:absolute;left:3%;top:6%;width:min(27%,300px)}
+.hkick{position:absolute;left:3.6%;bottom:11%;max-width:46%}
+.hkick .k{font-size:clamp(10px,1.05vw,12.5px);letter-spacing:.26em;text-transform:uppercase;
+color:var(--rust);font-weight:700}
+.hkick .ch{font-size:clamp(15px,1.9vw,24px);color:var(--ttl);margin-top:9px;line-height:1.3;
+font-weight:400}
+.hkick .ch b{font-weight:700}
 .mark img{display:block;width:100%}
 .herocap{padding:20px 16px 2px;margin:0 auto}
 .herocap .v{max-width:680px}
@@ -35,8 +38,11 @@ object-position:center 62%}
 .herocap .k{font-size:11px;letter-spacing:.17em;text-transform:uppercase;
 color:var(--rust);font-weight:700}
 .herocap .v{font-size:17px;color:var(--ink);margin-top:6px;line-height:1.5}
-@media(max-width:700px){.hero img.bg{height:170px;object-fit:cover;object-position:72% 58%}
-.mark{width:150px;left:10px;top:8px;transform:none}.herocap .v{font-size:15.4px}}
+@media(max-width:720px){.hero img.bg{height:150px;object-fit:cover;object-position:78% 58%}
+.mark{width:124px;left:12px;top:10px;transform:none}
+.hkick{position:static;max-width:none;padding:16px 16px 2px}
+.hkick .ch{font-size:17px;margin-top:7px}
+.herocap .v{font-size:15.4px}}
 .wrap{padding:0 16px 70px}
 @media(min-width:960px){.wrap{max-width:1150px;margin:0 auto}}
 .intro{padding:20px 0 2px;max-width:640px}
@@ -175,11 +181,11 @@ padding:18px 20px;text-decoration:none;display:block}
 .sc2:hover{border-color:var(--rust)}
 
 </style></head><body>
-<div class="bar"><div class="brandblock"><span class="k">The journal</span><span class="t">Pottery</span></div>
+<div class="bar"><span class="brandline">Handmade by Lilian</span>
 <nav><a href="index.html" class="on">Journal</a><a href="pieces.html">Pieces</a>
 <a href="next.html">What&rsquo;s next</a><a href="glazes.html">Glazes</a></nav></div>
 <div class="hero"><img class="bg" src="i/hero.jpg" alt="">
-<div class="mark"><img src="i/logo.png" alt="Lilian"></div></div>
+<div class="mark"><img src="i/logo.png" alt="Lilian"></div><div class="hkick"><div class="k">Pottery journal</div><div class="ch"><b>Fall 2026</b> &middot; Beginners wheel throwing</div></div></div>
 <div class="wrap">
 <div class="jhead"><p>Wheel-thrown work, fired to cone 6 in oxidation. This is where I keep track of what I made, 
 what went on it, and how it came out of the kiln &mdash; including the ones that didn&rsquo;t work.</p></div>
